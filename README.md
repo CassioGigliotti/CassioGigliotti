@@ -44,6 +44,7 @@ Power BI · DAX · Python · Pandas · SQL Server · Power Query · Excel · Fig
   Tecnologias: Python · Pandas · SciPy · Statsmodels · Estatística  
 
   🔗 [Acesse o projeto no GitHub](https://github.com/CassioGigliotti/teste-ab-marketing-campaigns)
+  
 
 - 📊 **Cashback Dinâmico por Cliente** 
   
@@ -52,6 +53,7 @@ Power BI · DAX · Python · Pandas · SQL Server · Power Query · Excel · Fig
   Tecnologias: Python · Pandas · SQL Server · Excel 
 
   🔗 [Acesse o projeto no GitHub](https://github.com/CassioGigliotti/projeto-cashback-python)
+  
 
 - 🧬 **Classificação de Câncer com Machine Learning**
 
