@@ -27,6 +27,9 @@
 
 ### 📂 Alguns dos meus projetos
 
+- 🆎 **Teste A/B**  
+  🔗 [Acesse o projeto no GitHub](https://github.com/CassioGigliotti/teste-ab-marketing-campaigns)
+
 - 📊 **Cashback Dinâmico por Cliente**  
   🔗 [Acesse o projeto no GitHub](https://github.com/CassioGigliotti/projeto-cashback-python)
 
