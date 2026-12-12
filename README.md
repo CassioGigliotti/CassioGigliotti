@@ -30,7 +30,7 @@
   <img src="https://img.icons8.com/fluency/48/sql.png" width="40" alt="SQL"/>
 </p>
 
-###**Tecnologias e conhecimentos** 
+### **Tecnologias e conhecimentos** 
 Power BI · DAX · Python · Pandas ·  SQL · SQL Server · Power Query · Excel · Figma · Estatística Aplicada · Machine Learning
 ---
 
